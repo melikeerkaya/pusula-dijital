@@ -1,0 +1,22 @@
+# Derleme çıktıları
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+Properties/serviceDependencies.local.json
+Properties/serviceDependencies.local.json.user
+
+# Yardımcı dosyalar (uygulama bunları kullanmıyor)
+Index-hazir.txt
+pusula-site.html
+
+# Araç ayarları
+.claude/
+
+# Gizli bilgiler
+*.pfx
+.env
+appsettings.Production.json
