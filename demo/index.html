@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pusula Dijital (tasarım demosu)</title>
+    <meta name="description" content="Pusula Dijital: 3D ve animasyonlu örnek web tasarım firması sitesinin ön yüz demosu.">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Unbounded:wght@400;600;800&display=swap">
+    <link rel="stylesheet" href="css/pusula.css">
+</head>
+<body>
+
+<canvas id="world" aria-hidden="true"></canvas>
+<main>
+
+<!-- ÜST MENÜ -->
+<header class="wrap">
+  <a class="logo" href="#ust">pusula<i>.</i></a>
+  <nav aria-label="Ana menü">
+    <a href="#isler">İşlerimiz</a>
+    <a href="#hizmetler">Hizmetler</a>
+    <a href="#paketler">Paketler</a>
+    <a href="#teklif">İletişim</a>
+    <a class="btn hot" href="https://github.com/melikeerkaya/pusula-dijital" target="_blank" rel="noopener">Kodu gör</a>
+  </nav>
+</header>
+
+<!-- AÇILIŞ VİTRİNİ (3D halka dunya.js ile çizilir) -->
+<section id="ust" class="wrap">
+  <h1><span>Markanız</span><span class="grad">sahneye çıksın.</span></h1>
+  <p>Döndüren, kaydıran, akılda kalan web siteleri tasarlıyoruz.</p>
+  <div class="actions"><a class="btn hot" href="#teklif">Projeni başlat</a><a class="btn" href="#isler">İşleri gör</a></div>
+</section>
+
+<!-- KAYAN ŞERİTLER -->
+<div class="bands" aria-hidden="true">
+  <div class="band b"><div><span>E-ticaret</span><span>✦</span><span>Marka kimliği</span><span>✦</span><span>SEO</span><span>✦</span><span>E-ticaret</span><span>✦</span><span>Marka kimliği</span><span>✦</span><span>SEO</span><span>✦</span></div></div>
+  <div class="band a"><div><span>Web tasarım</span><span>✦</span><span>UI/UX</span><span>✦</span><span>Hareketli arayüz</span><span>✦</span><span>Web tasarım</span><span>✦</span><span>UI/UX</span><span>✦</span><span>Hareketli arayüz</span><span>✦</span></div></div>
+</div>
+
+<!-- BÜYÜK CÜMLE -->
+<section class="say wrap">
+  <p><span>İyi bir site</span> <span>yalnızca</span> <span>bilgi vermez;</span> <span>ziyaretçiyi</span> <span>içeri</span> <span>davet eder,</span> <span class="grad">gezdirir</span> <span>ve</span> <span class="grad">aklında</span> <span class="grad">kalır.</span></p>
+</section>
+
+<!-- SAHNEDEKİ İŞLER (3D ekranlar sahneler.js ile çizilir) -->
+<section id="isler" class="wrap">
+  <h2>Sahnedeki <span class="grad">işler</span></h2>
+  <article class="work" style="--a:#4de8ff">
+    <div class="copy"><span>E-ticaret konsepti</span><h3>Volt Scooter</h3><p>Test sürüşünden siparişe uzanan, hız hissi veren elektrikli scooter mağazası.</p></div>
+    <div class="s3d" data-scene="volt"></div>
+  </article>
+  <article class="work" style="--a:#a98bff">
+    <div class="copy"><span>Uygulama sitesi konsepti</span><h3>Orbit Cüzdan</h3><p>Harcamayı ve birikimi tek ekranda toplayan dijital cüzdan tanıtımı.</p></div>
+    <div class="s3d" data-scene="orbit"></div>
+  </article>
+  <article class="work" style="--a:#ff4fd8">
+    <div class="copy"><span>Etkinlik sitesi konsepti</span><h3>Nova Festival</h3><p>Programı, sahneleri ve biletleri neon bir evrende toplayan festival sitesi.</p></div>
+    <div class="s3d" data-scene="nova"></div>
+  </article>
+</section>
+
+<!-- HİZMETLER -->
+<section id="hizmetler" class="wrap">
+  <h2>Neler <span class="grad">yapıyoruz?</span></h2>
+  <div class="grid">
+    <article class="tilt service reveal"><canvas data-icon="katman" width="480" height="400" aria-hidden="true"></canvas><h3>UI/UX tasarım</h3><p>Kullanıcının yolunu çizen akışlar ve arayüzler.</p></article>
+    <article class="tilt service reveal"><canvas data-icon="kup" width="480" height="400" aria-hidden="true"></canvas><h3>Kurumsal web sitesi</h3><p>Mobil uyumlu, panelden güncellenen siteler.</p></article>
+    <article class="tilt service reveal"><canvas data-icon="paket" width="480" height="400" aria-hidden="true"></canvas><h3>E-ticaret</h3><p>Ürün, sipariş ve ödeme süreçleri tek yerde.</p></article>
+    <article class="tilt service reveal"><canvas data-icon="dugum" width="480" height="400" aria-hidden="true"></canvas><h3>Hareket ve 3D</h3><p>Dikkati ürüne çeken akıcı animasyonlar.</p></article>
+    <article class="tilt service reveal"><canvas data-icon="kristal" width="480" height="400" aria-hidden="true"></canvas><h3>Marka kimliği</h3><p>Logo, renk ve yazı düzeni tek bir dilde.</p></article>
+    <article class="tilt service reveal"><canvas data-icon="yorunge" width="480" height="400" aria-hidden="true"></canvas><h3>SEO ve yayın</h3><p>Siteyi yayına alıyor, aramada bulunur hâle getiriyoruz.</p></article>
+  </div>
+</section>
+
+<!-- SÜREÇ -->
+<section id="surec" class="wrap">
+  <h2>Perde <span class="grad">arkası</span></h2>
+  <ol>
+    <li><span class="num">1</span><strong>Dinliyoruz</strong><span>Markanızı ve hedefinizi anlıyoruz.</span></li>
+    <li><span class="num">2</span><strong>Çiziyoruz</strong><span>Sayfa düzenini onayınıza sunuyoruz.</span></li>
+    <li><span class="num">3</span><strong>Kodluyoruz</strong><span>Tasarımı yönetilebilir bir siteye çeviriyoruz.</span></li>
+    <li><span class="num">4</span><strong>Yayınlıyoruz</strong><span>Siteyi açıyor, sonrasında destek veriyoruz.</span></li>
+  </ol>
+</section>
+
+<!-- PAKETLER -->
+<section id="paketler" class="wrap">
+  <h2>Size uyan <span class="grad">paket</span></h2>
+  <div class="grid">
+    <article class="tilt plan reveal"><h3>Başlangıç</h3><strong>[FİYAT] <small>/ ay</small></strong><ul><li>Tek sayfa site</li><li>Yönetim paneli</li><li>E-posta desteği</li></ul><a class="btn" href="#teklif">Üye ol</a></article>
+    <article class="tilt plan star reveal"><h3>Büyüme</h3><strong>[FİYAT] <small>/ ay</small></strong><ul><li>Kurumsal site</li><li>Hareketli arayüz</li><li>Öncelikli destek</li></ul><a class="btn hot" href="#teklif">Üye ol</a></article>
+    <article class="tilt plan reveal"><h3>Kurumsal</h3><strong>[FİYAT] <small>/ ay</small></strong><ul><li>E-ticaret</li><li>Özel entegrasyon</li><li>Aylık rapor</li></ul><a class="btn" href="#teklif">Üye ol</a></article>
+  </div>
+</section>
+
+<!-- İLETİŞİM FORMU (demo sürümde mesaj kaydedilmez) -->
+<section id="teklif" class="wrap">
+  <div class="pitch"><h2>Sahne <span class="grad">sizin.</span></h2><canvas data-icon="final" width="480" height="400" aria-hidden="true"></canvas></div>
+  <form id="form">
+    <label for="ad">Ad soyad<input id="ad" name="AdSoyad" type="text" autocomplete="name" required maxlength="100"></label>
+    <label for="eposta">E-posta<input id="eposta" name="Eposta" type="email" autocomplete="email" required maxlength="150"></label>
+    <label for="proje">Projeniz<textarea id="proje" name="Icerik" rows="3" required maxlength="2000"></textarea></label>
+    <button class="btn hot" type="submit">Gönder</button>
+    <p id="sonuc" role="status"></p>
+  </form>
+</section>
+
+<!-- ALT BİLGİ -->
+<footer class="wrap">
+  <div class="foot"><span>[TELEFON] · [E-POSTA] · İstanbul</span><span>Örnek bir portföy projesidir. Bu sayfa yalnızca ön yüz demosudur.</span></div>
+  <strong class="giant" aria-hidden="true">pusula<i>.</i></strong>
+</footer>
+</main>
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+    <script src="js/dunya.js"></script>
+    <script src="js/sahneler.js"></script>
+    <script src="js/iletisim-demo.js"></script>
+</body>
+</html>
